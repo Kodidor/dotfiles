@@ -21,7 +21,3 @@ This list could be deprecated:
 - https://github.com/zsh-users/zsh-syntax-highlighting.git
 - https://github.com/junegunn/fzf#installation
 
-Code could be more up-to-date:
-- .chezmoiexternal.toml
-- .chezmoiscripts/run_once_before_install-base.sh.tmpl
-
