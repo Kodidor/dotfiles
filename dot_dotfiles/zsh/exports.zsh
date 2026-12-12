@@ -11,3 +11,6 @@ export SSH_AUTH_SOCK=$HOME/.ssh/proton-pass-ssh-agent.sock
 
 # Rust, rustup standard install location
 [[ -d "$HOME/.cargo/bin" ]] && export PATH="$HOME/.cargo/bin:$PATH"
+
+# Alire
+[[ -d "$HOME/.alire/bin" ]] && export PATH="$HOME/.alire/bin:$PATH"
